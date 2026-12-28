@@ -1,3 +1,5 @@
+### Work in progress. Originally built this as guide for friend to answer my questions while I'm under the car or too drunk.. 
+
 # 1991 Toyota 4Runner / Hilux Surf (LN130) 2L-T Interactive Repair Manual
 
 A static, client-side interactive workshop manual, diagnostic suite, and machine-shop reference for the **1991 Toyota 4Runner / Hilux Surf (LN130)** equipped with the **2.4L 2L-T mechanical turbo-diesel engine**, based on Toyota FSM **RM520E / RM582E** specifications.
