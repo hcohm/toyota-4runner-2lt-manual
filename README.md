@@ -6,7 +6,6 @@ A static, client-side interactive workshop manual, diagnostic suite, and machine
 
 **[https://hcohm.github.io/toyota-4runner-2lt-manual/](https://hcohm.github.io/toyota-4runner-2lt-manual/)**
 
-> **Note:** The previous custom DNS domain has been revoked. The manual is now served directly from GitHub Pages at the URL above.
 
 ## What's Included (7 Master Hubs)
 
@@ -23,19 +22,3 @@ A static, client-side interactive workshop manual, diagnostic suite, and machine
 - **Global Quick Search (`Cmd/Ctrl + K`)** across specifications, tools, and procedures.
 - **High-Contrast Garage Mode** toggle for improved visibility in the workshop.
 - **Offline-Friendly Static App** — runs entirely in the browser with no backend required once loaded.
-
-## Local Development
-
-Built with React 19, TypeScript, Vite, Tailwind CSS, and Lucide icons.
-
-```bash
-npm ci
-npm run dev      # Start local development server
-npm run build    # Type-check (tsc -b) and build production bundle to dist/
-npm run preview  # Preview the production build locally
-npm run lint     # Run oxlint
-```
-
-## Deployment
-
-Pushes to `main` automatically build and deploy the site to GitHub Pages at [https://hcohm.github.io/toyota-4runner-2lt-manual/](https://hcohm.github.io/toyota-4runner-2lt-manual/) via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
